@@ -1,0 +1,424 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Custom Pink Theme */
+.bg-pink {
+    background-color: #fcfcfc !important;
+}
+
+.text-pink {
+    color: #c4b7f3;
+}
+
+.border-pink {
+    border: 2px solid #221a1a !important;
+}
+
+.navbar.bg-pink {
+    background-color: #b1baee !important;
+}
+
+.navbar .nav-link,
+.navbar .navbar-brand {
+    color: rgb(0, 0, 0) !important;
+}
+
+.navbar .nav-link:hover {
+    text-decoration: underline;
+}
+
+/* Header Background */
+.header-bg {
+    background: linear-gradient(45deg, #211f88, #cf0909);
+}
+
+/* Skill Box Hover */
+.skill-box:hover {
+    background-color: #ffffff;
+    transform: scale(1.02);
+    transition: 0.3s ease-in-out;
+}
+.header-bg {
+    background-color: #ff69b4; /* pink nga kolor */
+    background-size: cover;
+    background-position: center;
+}
+/* -------------------------
+   Global Styles
+------------------------- */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    scroll-behavior: smooth;
+    background-color: #f8f9fa;
+    color: #333;
+    margin: 0;
+    padding: 0;
+}
+
+/* -------------------------
+   Navbar
+------------------------- */
+.navbar.bg-pink {
+    background-color: #1a1a1a !important;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+}
+
+.navbar .nav-link {
+    color: #ff66b2 !important;
+    font-weight: 500;
+    transition: color 0.3s, transform 0.3s;
+}
+
+.navbar .nav-link:hover {
+    color: #ff99cc !important;
+    transform: scale(1.1);
+}
+
+.navbar-brand {
+    font-weight: bold;
+    font-size: 1.5rem;
+    color: #ff66b2 !important;
+}
+
+/* -------------------------
+   Header
+------------------------- */
+.header-bg {
+    background: linear-gradient(135deg, #ff66b2, #990099);
+    color: #fff;
+    padding: 120px 20px;
+    text-align: center;
+    animation: fadeIn 1.5s ease-in-out;
+}
+
+.header-bg h1 {
+    font-size: 2.8rem;
+    margin-bottom: 15px;
+    animation: slideDown 1.5s ease-in-out;
+}
+
+.header-bg p {
+    font-size: 1.2rem;
+}
+
+/* -------------------------
+   About Section
+------------------------- */
+#about img {
+    max-width: 200px;
+    transition: transform 0.5s ease, box-shadow 0.5s ease;
+    border-radius: 50%;
+}
+
+#about img:hover {
+    transform: scale(1.15) rotate(-3deg);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+}
+
+#about ul li {
+    padding: 5px 0;
+}
+
+/* -------------------------
+   Skills Section
+------------------------- */
+.skill-box {
+    transition: transform 0.4s, box-shadow 0.4s, background 0.4s;
+    cursor: pointer;
+}
+
+.skill-box:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    background: #ffe6f0;
+}
+
+/* -------------------------
+   Portfolio Section
+------------------------- */
+.card.border-pink {
+    border-color: #ff66b2 !important;
+    transition: transform 0.4s, box-shadow 0.4s;
+}
+
+.card.border-pink:hover {
+    transform: translateY(-10px) scale(1.03);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.3);
+}
+
+/* -------------------------
+   Hobbies Section
+------------------------- */
+#projects .card {
+    overflow: hidden;
+    transition: transform 0.4s, box-shadow 0.4s;
+    cursor: pointer;
+}
+
+#projects .card img {
+    transition: transform 0.5s, filter 0.5s;
+}
+
+#projects .card:hover {
+    transform: translateY(-10px) scale(1.03);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.3);
+}
+
+#projects .card:hover img {
+    transform: scale(1.2);
+    filter: brightness(0.85);
+}
+
+/* -------------------------
+   Contact Section
+------------------------- */
+#contact {
+    background: linear-gradient(135deg, #ff66b2, #990099);
+    animation: fadeIn 2s ease-in-out;
+}
+
+#contact a {
+    color: #fff;
+    transition: color 0.3s, text-decoration 0.3s;
+}
+
+#contact a:hover {
+    color: #ffccff;
+    text-decoration: underline;
+}
+
+/* -------------------------
+   Footer
+------------------------- */
+footer {
+    background-color: #1a1a1a;
+    color: #fff;
+    padding: 15px 0;
+    text-align: center;
+}
+
+/* -------------------------
+   Animations
+------------------------- */
+@keyframes fadeIn {
+    from {opacity: 0;}
+    to {opacity: 1;}
+}
+
+@keyframes slideDown {
+    from {opacity: 0; transform: translateY(-30px);}
+    to {opacity: 1; transform: translateY(0);}
+}
+
+/* -------------------------
+   Responsive
+------------------------- */
+@media (max-width: 768px) {
+    .header-bg h1 {
+        font-size: 2rem;
+    }
+
+    #about img {
+        margin-bottom: 20px;
+    }
+
+    .skill-box, .card {
+        margin-bottom: 20px;
+    }
+}
+/* -------------------------
+   About Me Section with Background Image
+------------------------- */
+#about {
+    background-image: url('oo.jpeg'); /* ilisi sa imong image */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    color: #fff;
+    padding: 60px 20px;
+    border-radius: 10px;
+    position: relative;
+    z-index: 1;
+}
+
+#about::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.6); /* dark overlay */
+    border-radius: 10px;
+    z-index: -1;
+}
+
+/* -------------------------
+   Skills Section with Background Image
+------------------------- */
+#skills {
+    background-image: url('oo.jpeg'); /* ilisi sa imong image */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    padding: 60px 20px;
+    border-radius: 10px;
+    color: #fff;
+    position: relative;
+}
+
+#skills::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.6); /* dark overlay */
+    border-radius: 10px;
+    z-index: -1;
+}
+
+/* -------------------------
+   Portfolio Section with Background Image
+------------------------- */
+#portfolio {
+    background-image: url('oo.jpeg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    color: #fff;
+    padding: 60px 20px;
+    border-radius: 10px;
+    position: relative;
+}
+
+#portfolio::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.6);
+    border-radius: 10px;
+    z-index: -1;
+}
+
+/* -------------------------
+   Hobbies / Projects Section with Background Image
+------------------------- */
+#projects {
+    background-image: url('oo.jpeg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    color: #fff;
+    padding: 60px 20px;
+    border-radius: 10px;
+    position: relative;
+}
+
+#projects::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.6);
+    border-radius: 10px;
+    z-index: -1;
+}
+
+/* -------------------------
+   Contact Section with Background Image
+------------------------- */
+#contact {
+    background-image: url('oo.jpeg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    color: #fff;
+    padding: 60px 20px;
+    text-align: center;
+    position: relative;
+    border-radius: 10px;
+}
+
+#contact::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.6);
+    border-radius: 10px;
+    z-index: -1;
+}
+/* -------------------------
+   Header Section with Background Image
+------------------------- */
+header.header-bg {
+    background-image: url('pp.jpeg'); /* ilisi sa imong image */
+    background-size: cover;       /* mo-fit ang image sa header */
+    background-position: center;  /* center ang image */
+    background-repeat: no-repeat;
+    background-attachment: fixed; /* optional: para parallax effect */
+    color: #fff;
+    padding: 120px 20px;
+    text-align: center;
+    position: relative;
+    border-radius: 10px;
+}
+
+/* Dark overlay para readable ang text */
+header.header-bg::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5); /* adjust opacity 0.4-0.7 */
+    border-radius: 10px;
+    z-index: -1;
+}
+
+/* Make sure h1 is above overlay */
+header.header-bg h1,
+header.header-bg p {
+    position: relative;
+    z-index: 1;
+}
+/* About Me Text Animation */
+#about h2, 
+#about ul, 
+#about p {
+    opacity: 0;
+    transform: translateY(20px);
+    animation: fadeSlideIn 1s forwards;
+}
+
+/* Delay para stagger effect */
+#about h2 { animation-delay: 0.2s; }
+#about ul { animation-delay: 0.5s; }
+#about p  { animation-delay: 0.8s; }
+
+@keyframes fadeSlideIn {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+
